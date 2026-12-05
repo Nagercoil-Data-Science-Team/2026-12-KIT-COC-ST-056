@@ -1,1 +1,3 @@
-# 2026-12-KIT-COC-ST-056
+Title : Adversarial Machine Learning: Vulnerabilities and Defence Strategies in Neural Networks
+
+Domain: Adversarial Machine Learning,Neural Networks
